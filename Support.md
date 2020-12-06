@@ -1,0 +1,3 @@
+If you have found a bug, please open a ticket on the [project issue tracker](https://github.com/intuit/Trapheus/issues). Please follow the issue creation template and provide enough information for the developers to understand or replicate the issue.
+
+To request an invite to the Trapheus slack channel, please send an e-mail to: [rite2rohit88 AT gmail DOT com]( rite2rohit88@gmail.com) / [devadas DOT namita AT gmail DOT com](devadas.namita@gmail.com) - and you must include a link to the existing issues or any that you have posted. Apologies for the extra step, but this is needed to reduce spam.
